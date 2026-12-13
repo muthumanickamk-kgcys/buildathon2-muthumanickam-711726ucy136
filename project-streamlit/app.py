@@ -12,7 +12,7 @@ import streamlit as st
 
 # ---------- 1. Page setup ----------
 # TODO: your app's name and an emoji
-st.set_page_config(page_title="My Project", page_icon="🚀")
+st.set_page_config(page_title="Water Tracker", page_icon="💧")
 
 
 # ---------- 2. Memory (session_state) ----------
@@ -26,17 +26,17 @@ if "entries" not in st.session_state:
 # ---------- 3. Sidebar (optional) ----------
 with st.sidebar:
     st.header("About")
-    st.write("TODO: one line about your app, and your name")
+    st.write("Track how much water you drink - Muthu")
 
 
 # ---------- 4. Title ----------
-st.title("🚀 My Project")
-st.caption("TODO: say in one sentence what your app does")
+st.title("💧 Water Tracker ")
+st.caption("Type how many glasses of water you drank and add it to your list.")
 
 
 # ---------- 5. Inputs ----------
 # TODO: replace with your inputs (text_input, number_input, selectbox, slider...)
-text = st.text_input("Type something")
+text = st.text_input("Type something e.g., 2 glasses morning")
 
 
 # ---------- 6. Action + logic ----------
